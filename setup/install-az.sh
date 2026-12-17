@@ -60,10 +60,6 @@ curl -fsSL 'https://azurecliprod.blob.core.windows.net/$root/deb_install.sh' | s
 
 log "downloading gpg public key rings..."
 
-    # curl -sLS https://packages.microsoft.com/keys/microsoft.asc |
-    # gpg --dearmor | sudo tee /etc/apt/keyrings/microsoft.gpg > /dev/null
-    # chmod go+r /etc/apt/keyrings/microsoft.gpg
-    # curl -fsSL 'https://azurecliprod.blob.core.windows.net/$root/deb_install.sh' | sudo bash
     curl -sLS https://packages.microsoft.com/keys/microsoft.asc |
     gpg --dearmor | sudo tee /etc/apt/keyrings/microsoft.gpg > /dev/null
     sudo chmod go+r /etc/apt/keyrings/microsoft.gpg
