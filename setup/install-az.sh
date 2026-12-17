@@ -55,7 +55,8 @@ sudo apt-get install -y --no-install-recommends \
 
 sudo apt-get clean -y
 rm -rf /var/lib/apt/lists/*
-
+sudo apt-get update
+curl -fsSL 'https://azurecliprod.blob.core.windows.net/$root/deb_install.sh' | sudo bash
 
 log "downloading gpg public key rings..."
 
@@ -75,8 +76,8 @@ log "downloading gpg public key rings..."
     Signed-by: /etc/apt/keyrings/microsoft.gpg" | sudo tee /etc/apt/sources.list.d/azure-cli.sources
 
 
-    sudo apt-get update
-    sudo apt-get install azure-cli
+sudo apt-get update
+curl -fsSL 'https://azurecliprod.blob.core.windows.net/$root/deb_install.sh' | sudo bash
 
 
 
