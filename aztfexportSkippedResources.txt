@@ -1,0 +1,6 @@
+Following resources are marked to be skipped:
+
+- /subscriptions/12e22f07-67e9-4d81-a339-79d25c1be491/resourceGroups/careerkloud-intern/providers/Microsoft.AzureActiveDirectory/ciamDirectories/careerkloud.onmicrosoft.com
+- /subscriptions/12e22f07-67e9-4d81-a339-79d25c1be491/resourceGroups/careerkloud-intern/providers/Microsoft.ContainerRegistry/registries/acrsybtestggpusnhesh5jsw/privateEndpointConnections/acrsybtestggpusnhesh5jsw.597e0bbd43bc4059a0614f4ec4d2b16f
+- /subscriptions/12e22f07-67e9-4d81-a339-79d25c1be491/resourceGroups/careerkloud-intern/providers/Microsoft.Network/privateDnsZones/careerkloud.com/SOA/@
+- /subscriptions/12e22f07-67e9-4d81-a339-79d25c1be491/resourceGroups/careerkloud-intern/providers/Microsoft.Storage/storageAccounts/storagerunuuo57tc2mg/blobServices/default
