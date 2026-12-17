@@ -8,7 +8,7 @@ resource "azurerm_resource_group" "res-1" {
 resource "azurerm_ssh_public_key" "res-1" {
   location            = "francecentral"
   name                = "myvmterraform_key"
-  public_key          = "ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABgQDPDXavPPDYvnhQJROlIWqMCsJQRWwNyJyYoAxjx8JyScWrHOQs8whh4DWf9tScAd3+eQ57EOu9QZl04Zi8ZIYcsM1/DIreI7Xy+DEG9XlGgI7LeTp8Lv2ShosdJHQ/RuuwmZzX9xfYi7j6u1jcmu0w55/TmRdgBKKGyzCGvb+5oU5IXNsumjwEYYVRbJ+iK3Y9BkFxwpTWYwl9rsfAmM289DMWN1IrIy+9jJKMYs+zLEiuxpNoOeTD1UKMV9/xHoHCbKOJUwctL1RbX3jCTp/VGOFnbnY7hyvte5ZTvN7bCgQVXy03JuVSizCR4LXbMdfqyXPIdbJ/j7aOfljv8pnY87bLH71beHYhPCn5BXfGd+LFH/O7Xc0rCI4Yo6rZXaB5XNxg0QQWjx5pi0cuzQvmnKFgWfAYTpUenyJZX2jG6kJ1Wm+JpQCByjyDgngVhYWvElLbGd5RFYZ5l9LgG0AmtY7YJOC/+kAbKr3fKS6nlDA/onq/4nWy9oYZGKqNIhU= generated-by-azure"
+  public_key          = "xxx"
   resource_group_name = azurerm_resource_group.res-1.name
 }
 resource "azurerm_linux_virtual_machine" "res-1" {
@@ -25,7 +25,7 @@ resource "azurerm_linux_virtual_machine" "res-1" {
   additional_capabilities {
   }
   admin_ssh_key {
-    public_key = "ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABgQDPDXavPPDYvnhQJROlIWqMCsJQRWwNyJyYoAxjx8JyScWrHOQs8whh4DWf9tScAd3+eQ57EOu9QZl04Zi8ZIYcsM1/DIreI7Xy+DEG9XlGgI7LeTp8Lv2ShosdJHQ/RuuwmZzX9xfYi7j6u1jcmu0w55/TmRdgBKKGyzCGvb+5oU5IXNsumjwEYYVRbJ+iK3Y9BkFxwpTWYwl9rsfAmM289DMWN1IrIy+9jJKMYs+zLEiuxpNoOeTD1UKMV9/xHoHCbKOJUwctL1RbX3jCTp/VGOFnbnY7hyvte5ZTvN7bCgQVXy03JuVSizCR4LXbMdfqyXPIdbJ/j7aOfljv8pnY87bLH71beHYhPCn5BXfGd+LFH/O7Xc0rCI4Yo6rZXaB5XNxg0QQWjx5pi0cuzQvmnKFgWfAYTpUenyJZX2jG6kJ1Wm+JpQCByjyDgngVhYWvElLbGd5RFYZ5l9LgG0AmtY7YJOC/+kAbKr3fKS6nlDA/onq/4nWy9oYZGKqNIhU= generated-by-azure"
+    public_key = ""
     username   = "azureuser"
   }
   boot_diagnostics {
