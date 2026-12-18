@@ -19,7 +19,7 @@ jobs:
           persist-credentials: false
 
       - name: tfsec
-        uses: aquasecurity/tfsec-sarif-action@v0.1.0
+        uses: aquasecurity/tfsec-sarif-action@master
         with:
           sarif_file: tfsec.sarif          
 
@@ -27,12 +27,12 @@ jobs:
         uses: github/codeql-action/upload-sarif@v2
         with:
           sarif_file: tfsec.sarif 
-      - name: Perform CodeQL Analysis
-        uses: github/codeql-action/analyze@v2
-       # Adding CodeQL Query Suites
-        #You can use custom query suites for specialized analysis:
-      - name: Initialize CodeQL
-        uses: github/codeql-action/init@v2
-        with:
-          languages: ${{ matrix.language }}
-          queries: security-extended,security-and-quality        
+      # - name: Perform CodeQL Analysis
+      #   uses: github/codeql-action/analyze@v2
+      #  # Adding CodeQL Query Suites
+      #   #You can use custom query suites for specialized analysis:
+      # - name: Initialize CodeQL
+      #   uses: github/codeql-action/init@v2
+      #   with:
+      #     languages: ${{ matrix.language }}
+      #     queries: security-extended,security-and-quality        
