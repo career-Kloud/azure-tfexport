@@ -7,7 +7,23 @@ This repo demonstrate the steps to import azure resources into terraform using t
 
 clone the repo - 
 
+- Navigate to the setup folder and run the install scripts -  install the following scripts - ensure to make them executable
+run on each file
+```
+e.g chmod +x install-az.sh
+ - install-az.sh
+ - install-aztfexport.sh
+ - install-terraform.sh
+ - install-tfsec.sh
+```
+![Diagram](setup/aztfexport.png)
+![Diagram](./setup/aztfexport.png)
 
+## RUN THE AZTFEXPORT TO START EXPORTING THE COMPLETE AZURE RESOURCES IN A RESOURCE GROUP TO TERRAFORM
+```
+ aztfexport resource-group careerkloud-intern
+
+```
 
 sudo chown 777 main.tf 
 
@@ -18,7 +34,7 @@ sudo chown 777 main.tf
 Post export hash and secret keys may be exposed to the public: git prevents pushing code with secrets.
 To fix this ->
 - 1. review all exposed keys and replaced them
-- 2. use terraforn scanning tools to scan the entire repo -  tfsec
+- 2. use terraforn scanning tools to scan the entire repo -  tfsec/trivy
 
 ## Installing tfsec
 
@@ -47,7 +63,7 @@ To fix this ->
  brew install tfsec
 - next run -> tfsec . --concise-output
 
-Aletrnativey you couldrun the install script
+Alternativey you could run the install script to deploy tfsec and trivy
 
 ```
 - chmod +x install-tfsec.sh
@@ -63,4 +79,6 @@ trivy fs .
 The trivy scan report displays all vulnerabilities and exposed secrets in the code
 
 Run both commands to report the exposed secrets with trivy while tfsec -  report reveals any issue with the terraform setup
+```
 tfsec . --concise-output
+```
