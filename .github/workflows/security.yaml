@@ -24,14 +24,14 @@ jobs:
           sarif_file: tfsec.sarif          
 
       - name: Upload SARIF file
-        uses: github/codeql-action/upload-sarif@v2
+        uses: github/codeql-action/upload-sarif@v3
         with:
           sarif_file: tfsec.sarif 
-      # - name: Perform CodeQL Analysis
-      #   uses: github/codeql-action/analyze@v2
-      #  # Adding CodeQL Query Suites
-      #   #You can use custom query suites for specialized analysis:
-      # - name: Initialize CodeQL
+      - name: Perform CodeQL Analysis
+        uses: github/codeql-action/analyze@v3
+       # Adding CodeQL Query Suites
+        #You can use custom query suites for specialized analysis:
+      - name: Initialize CodeQL
       #   uses: github/codeql-action/init@v2
       #   with:
       #     languages: ${{ matrix.language }}
