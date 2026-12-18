@@ -32,7 +32,7 @@ jobs:
        # Adding CodeQL Query Suites
         #You can use custom query suites for specialized analysis:
       - name: Initialize CodeQL
-      #   uses: github/codeql-action/init@v2
-      #   with:
-      #     languages: ${{ matrix.language }}
-      #     queries: security-extended,security-and-quality        
+        uses: github/codeql-action/init@v2
+        with:
+          languages: ${{ matrix.language }}
+          queries: security-extended,security-and-quality        
