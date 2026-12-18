@@ -30,8 +30,8 @@ jobs:
           sarif_file: tfsec.sarif 
       - name: Perform CodeQL Analysis
         uses: github/codeql-action/analyze@v2
-        Adding CodeQL Query Suites
-        You can use custom query suites for specialized analysis:
+       # Adding CodeQL Query Suites
+        #You can use custom query suites for specialized analysis:
         yaml- name: Initialize CodeQL
         uses: github/codeql-action/init@v2
         with:
