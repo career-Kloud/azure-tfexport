@@ -60,4 +60,7 @@ or using trivy -  as the preferred option
 trivy fs .
 
 ```
-The try scan report displays all vulnerabilities and exposed secrets in the code
+The trivy scan report displays all vulnerabilities and exposed secrets in the code
+
+Run both commands to report the exposed secrets with trivy while tfsec -  report reveals any issue with the terraform setup
+tfsec . --concise-output
