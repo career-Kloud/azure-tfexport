@@ -24,11 +24,17 @@ jobs:
           sarif_file: tfsec.sarif          
 
       - name: Upload SARIF file
-        uses: github/codeql-action/upload-sarif@v3
+        uses: github/codeql-action/upload-sarif@master
         with:
           sarif_file: tfsec.sarif 
       # - name: Perform CodeQL Analysis
       #   uses: github/codeql-action/analyze@v3
       #  # Adding CodeQL Query Suites
       #   #You can use custom query suites for specialized analysis:
+      - name: Run Trivy vulnerability scanner in fs mode
+        uses: aquasecurity/trivy-action@v0.36.0
+        with:
+          scan-type: 'fs'
+          scan-ref: '.'
+          trivy-config: trivy.yaml
       
