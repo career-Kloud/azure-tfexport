@@ -4,6 +4,8 @@ on:
     branches:
       - main
   pull_request:
+
+schedule: 
 jobs:
   tfsec:
     name: tfsec sarif report
