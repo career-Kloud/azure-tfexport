@@ -16,27 +16,34 @@ e.g chmod +x install-az.sh
  - install-terraform.sh
  - install-tfsec.sh
 ```
-![Diagram](setup/aztfexport.png)
-![Diagram](./setup/aztfexport.png)
 
-## RUN THE AZTFEXPORT TO START EXPORTING THE COMPLETE AZURE RESOURCES IN A RESOURCE GROUP TO TERRAFORM
+
+## Run the Aaztfexport tool to start exporting azure resource from a resource group to terraform
+
 ```
  aztfexport resource-group careerkloud-intern
 
 ```
+![Diagram](setup/aztfexport.png)
+![Diagram](setup/aztfexport2.png)
 
+- Next -  Follow the instructions to complete the migration
+- If the main.tf file is locked or in accessible due to permissions issue -  run the command below
+
+```
 sudo chown 777 main.tf 
+```
 
 
 
 
-# Secret and Security Compromise
+### Exposed Secrets and Migration Validity
 Post export hash and secret keys may be exposed to the public: git prevents pushing code with secrets.
 To fix this ->
 - 1. review all exposed keys and replaced them
 - 2. use terraforn scanning tools to scan the entire repo -  tfsec/trivy
 
-## Installing tfsec
+### Installing tfsec
 
 
   1. go the the tfsec link and download homebrew to your codespace - https://aquasecurity.github.io/tfsec/v1.28.1/guides/installation/. Click on home brew -> hhttps://brew.sh/
